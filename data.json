@@ -1,0 +1,243 @@
+[
+  	{
+      "url": "games/air-warfare/",
+      "img": "static/img/air-warfare.png",
+      "name": "air-warfare",
+      "category": "popular,action"
+    },
+    {
+      "url": "games/angry-cat-shot/",
+      "img": "static/img/angry-cat-shot.png",
+      "name": "angry-cat-shot",
+      "category": "popular,action"
+    },
+    {
+      "url": "games/angry-heroes-game/",
+      "img": "static/img/angry-heroes-game.png",
+      "name": "angry-heroes-game",
+      "category": "popular,action"
+    },
+  	{
+      "url": "games/bouncing-ball/",
+      "img": "static/img/bouncing-ball.png",
+      "name": "bouncing-ball",
+      "category": "popular,strategy"
+    },
+    {
+      "url": "games/brick-out/",
+      "img": "static/img/brick-out.png",
+      "name": "brick-out",
+      "category": "popular,puzzle"
+    },
+    {
+      "url": "games/color-maze-puzzle/",
+      "img": "static/img/color-maze-puzzle.png",
+      "name": "color-maze-puzzle",
+      "category": "popular,strategy"
+    },
+    {
+      "url": "games/crazy-runner/",
+      "img": "static/img/crazy-runner.png",
+      "name": "crazy-runner",
+      "category": "popular,adventure"
+    },
+    {
+      "url": "games/cut-gold-fruits/",
+      "img": "static/img/cut-gold-fruits.png",
+      "name": "cut-gold-fruits",
+      "category": "popular,action"
+    },
+    {
+      "url": "games/drop-monster/",
+      "img": "static/img/drop-monster.png",
+      "name": "drop-monster",
+      "category": "popular,strategy"
+    },
+    {
+      "url": "games/drop-the-number/",
+      "img": "static/img/drop-the-number.png",
+      "name": "drop-the-number",
+      "category": "popular,puzzle"
+    },
+    {
+      "url": "games/duck-shooter/",
+      "img": "static/img/duck-shooter.png",
+      "name": "duck-shooter",
+      "category": "popular,sports"
+    },
+    {
+      "url": "games/dunk-hoop/",
+      "img": "static/img/dunk-hoop.png",
+      "name": "dunk-hoop",
+      "category": "popular,sports"
+    },
+    {
+      "url": "games/flappy-color-line/",
+      "img": "static/img/flappy-color-line.png",
+      "name": "flappy-color-line",
+      "category": "popular,strategy"
+    },
+    {
+      "url": "games/fruit-slasher/",
+      "img": "static/img/fruit-slasher.png",
+      "name": "fruit-slasher",
+      "category": "popular,action"
+    },
+    {
+      "url": "games/jumping-peak/",
+      "img": "static/img/jumping-peak.png",
+      "name": "jumping-peak",
+      "category": "popular,action"
+    },
+
+    {
+      "url": "games/animal-match/",
+      "img": "static/img/animal-match.png",
+      "name": "animal-match",
+      "category": "strategy"
+    },
+    {
+      "url": "games/arrow-master/",
+      "img": "static/img/arrow-master.png",
+      "name": "arrow-master",
+      "category": "action"
+    },
+    {
+      "url": "games/block-solver/",
+      "img": "static/img/block-solver.png",
+      "name": "block-solver",
+      "category": "puzzle"
+    },
+    {
+      "url": "games/boat-adventure/",
+      "img": "static/img/boat-adventure.png",
+      "name": "boat-adventure",
+      "category": "popular,adventure"
+    },
+    {
+      "url": "games/buddy-rescue/",
+      "img": "static/img/buddy-rescue.png",
+      "name": "buddy-rescue",
+      "category": "popular,adventure"
+    },
+    {
+      "url": "games/card-master/",
+      "img": "static/img/card-master.png",
+      "name": "card-master",
+      "category": "strategy"
+    },
+    {
+      "url": "games/castle-crusaders/",
+      "img": "static/img/castle-crusaders.png",
+      "name": "castle-crusaders",
+      "category": "popular,action"
+    },
+    {
+      "url": "games/circle-dash/",
+      "img": "static/img/circle-dash.png",
+      "name": "circle-dash",
+      "category": "strategy"
+    },
+    {
+      "url": "games/color-merge/",
+      "img": "static/img/color-merge.png",
+      "name": "color-merge",
+      "category": "popular,puzzle"
+    },
+    {
+      "url": "games/crystal-crush/",
+      "img": "static/img/crystal-crush.png",
+      "name": "crystal-crush",
+      "category": "puzzle"
+    },
+    {
+      "url": "games/crystal-fun/",
+      "img": "static/img/crystal-fun.png",
+      "name": "crystal-fun",
+      "category": "puzzle"
+    },
+    {
+      "url": "games/cute-riddle/",
+      "img": "static/img/cute-riddle.png",
+      "name": "cute-riddle",
+      "category": "popular,puzzle"
+    },
+    {
+      "url": "games/escape-maze/",
+      "img": "static/img/escape-maze.png",
+      "name": "escape-maze",
+      "category": "popular,puzzle"
+    },
+    {
+      "url": "games/find-the-letter/",
+      "img": "static/img/find-the-letter.png",
+      "name": "find-the-letter",
+      "category": "popular,strategy"
+    },
+    {
+      "url": "games/fruit-club/",
+      "img": "static/img/fruit-club.png",
+      "name": "fruit-club",
+      "category": "puzzle"
+    },
+    {
+      "url": "games/gem-fusion/",
+      "img": "static/img/gem-fusion.png",
+      "name": "gem-fusion",
+      "category": "puzzle"
+    },
+    {
+      "url": "games/germ-killar/",
+      "img": "static/img/germ-killar.png",
+      "name": "germ-killar",
+      "category": "action"
+    },
+    {
+      "url": "games/glow-sphere/",
+      "img": "static/img/glow-sphere.png",
+      "name": "glow-sphere",
+      "category": "sports"
+    },
+    {
+      "url": "games/jet-man/",
+      "img": "static/img/jet-man.png",
+      "name": "jet-man",
+      "category": "adventure"
+    },
+    {
+      "url": "games/jumping-fun/",
+      "img": "static/img/jumping-fun.png",
+      "name": "jumping-fun",
+      "category": "action"
+    },
+    {
+      "url": "games/magical-match/",
+      "img": "static/img/magical-match.png",
+      "name": "magical-match",
+      "category": "puzzle"
+    },
+    {
+      "url": "games/magnet-fun/",
+      "img": "static/img/magnet-fun.png",
+      "name": "magnet-fun",
+      "category": "strategy"
+    },
+    {
+      "url": "games/maze-master/",
+      "img": "static/img/maze-master.png",
+      "name": "maze-master",
+      "category": "strategy"
+    },
+    {
+      "url": "games/missile-destroyer/",
+      "img": "static/img/missile-destroyer.png",
+      "name": "missile-destroyer",
+      "category": "action"
+    },
+    {
+        "url": "games/fluid-challenge/",
+        "img": "static/img/fluid-challenge.png",
+        "name": "fluid-challenge",
+        "category": "strategy"
+      }
+]
